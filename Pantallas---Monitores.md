@@ -1,0 +1,1 @@
+Sección dedicada a las pantallas, es decir, a como disponer y que debemos hacer respecto los monitores
